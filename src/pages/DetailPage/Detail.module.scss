@@ -1,0 +1,449 @@
+// Variables
+$primary-color: #38b2ac; // Teal color
+$text-dark: #1a202c;
+$text-gray: #718096;
+$text-light-gray: #a0aec0;
+$bg-light: #f7fafc;
+$bg-sidebar: #f7fafc; // Light gray for sidebar background
+$border-color: #e2e8f0;
+
+.detailPage {
+  font-family: 'Arial', sans-serif;
+  color: $text-dark;
+  background-color: #fff;
+}
+
+// Header Section (Black background)
+.header {
+  background-color: #000;
+  color: #fff;
+  padding: 80px 0;
+  text-align: center;
+
+  h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 0;
+  }
+}
+
+// Main Container
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  gap: 40px;
+
+  @media (max-width: 992px) {
+    flex-direction: column;
+  }
+}
+
+// LEFT COLUMN: Main Content
+.mainContent {
+  flex: 2; // Chiếm 2 phần
+}
+
+// Job Header Info
+.jobHeader {
+  margin-bottom: 40px;
+
+  .metaTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+
+    .postedTime {
+      background-color: #e6fffa;
+      color: $primary-color;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .bookmarkIcon {
+      color: $text-light-gray;
+      cursor: pointer;
+      &:hover { color: $primary-color; }
+    }
+  }
+
+  .titleSection {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 20px;
+
+    .companyLogo {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: #edf2f7; // Placeholder
+    }
+
+    .titleText {
+      h2 {
+        font-size: 1.8rem;
+        font-weight: 800;
+        margin: 0 0 5px 0;
+      }
+      p {
+        color: $text-gray;
+        margin: 0;
+      }
+    }
+  }
+
+  .jobMetaIcons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    .metaItem {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: $text-gray;
+      font-size: 0.9rem;
+
+      svg {
+        color: $primary-color;
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+}
+
+// Generic Content Section (Description, Responsibilities, Skills)
+.contentSection {
+  margin-bottom: 40px;
+
+  h3 {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  p {
+    color: $text-gray;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .checkList {
+    list-style: none;
+    padding: 0;
+
+    li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 15px;
+      color: $text-gray;
+      line-height: 1.6;
+
+      svg {
+        color: $primary-color;
+        flex-shrink: 0; // Prevent icon shrinking
+        margin-top: 4px;
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+}
+
+// Tags & Share
+.footerMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 60px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid $border-color;
+
+  .tags {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    span.label {
+      font-weight: bold;
+      margin-right: 5px;
+    }
+
+    .tag {
+      background-color: #edf2f7;
+      color: $text-gray;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      transition: all 0.2s;
+      cursor: pointer;
+
+      &:hover {
+        background-color: $primary-color;
+        color: white;
+      }
+    }
+  }
+
+  .share {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    span { font-weight: bold; }
+
+    .socialIcon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #edf2f7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.2s;
+      color: $text-dark;
+
+      &:hover {
+        background-color: $primary-color;
+        color: white;
+      }
+
+      svg { width: 18px; height: 18px; }
+    }
+  }
+}
+
+// Related Jobs Section
+.relatedJobs {
+  h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  p { color: $text-gray; margin-bottom: 30px; }
+
+  .jobList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+.jobCard {
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  padding: 25px;
+  transition: box-shadow 0.2s;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+
+  .cardTop {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+
+    .timeTag {
+      background-color: #e6fffa;
+      color: $primary-color;
+      font-size: 0.75rem;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    
+    .bookmark {
+        color: #cbd5e0;
+        cursor: pointer;
+    }
+  }
+
+  .cardHeader {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+
+    img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    h4 {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin: 0 0 5px 0;
+    }
+    p { margin: 0; color: $text-gray; font-size: 0.9rem; }
+  }
+
+  .cardFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    .metaInfo {
+      display: flex;
+      gap: 15px;
+      
+      span {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: $text-gray;
+        font-size: 0.85rem;
+        
+        svg { color: $primary-color; width: 16px; height: 16px; }
+      }
+    }
+
+    .detailBtn {
+      background-color: $primary-color;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 600;
+
+      &:hover { background-color: darken($primary-color, 10%); }
+    }
+  }
+}
+
+
+// RIGHT COLUMN: Sidebar
+.sidebar {
+  flex: 1; // Chiếm 1 phần
+  min-width: 300px;
+}
+
+.applyBtn {
+  width: 100%;
+  background-color: $primary-color;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: background-color 0.2s;
+
+  &:hover { background-color: darken($primary-color, 10%); }
+}
+
+.sidebarWidget {
+  background-color: $bg-sidebar;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+
+  h4 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+}
+
+// Job Overview List
+.overviewList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  .overviewItem {
+    display: flex;
+    gap: 15px;
+
+    .iconBox {
+      color: $primary-color;
+      svg { width: 24px; height: 24px; }
+    }
+
+    .itemText {
+      display: flex;
+      flex-direction: column;
+      
+      span.label {
+        font-weight: bold;
+        color: $text-dark;
+        font-size: 0.95rem;
+        margin-bottom: 2px;
+      }
+      span.value {
+        color: $text-gray;
+        font-size: 0.9rem;
+      }
+    }
+  }
+}
+
+.miniMap {
+  margin-top: 20px;
+  width: 100%;
+  height: 150px;
+  border-radius: 8px;
+  overflow: hidden;
+  img { width: 100%; height: 100%; object-fit: cover; }
+}
+
+// Sidebar Contact Form
+.sidebarForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid transparent; // No border initially
+    background-color: #fff;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+
+    &:focus {
+      outline: none;
+      border-color: $primary-color;
+    }
+  }
+  
+  textarea {
+      resize: vertical;
+      min-height: 80px;
+  }
+
+  .sendBtn {
+    background-color: $primary-color;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+    width: auto;
+    align-self: flex-start;
+
+    &:hover { background-color: darken($primary-color, 10%); }
+  }
+}

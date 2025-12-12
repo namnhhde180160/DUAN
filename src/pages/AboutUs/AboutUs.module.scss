@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+// Variables
+$primary-color: #2FA896;
+$primary-dark: #248c7d;
+$text-white: #ffffff;
+$text-grey: #cccccc;
+$text-dark: #333333;
+$text-muted: #666666;
+$bg-light: #f9f9f9;
+$border-color: #eeeeee;
+
+.wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  background-color: $bg-light;
+}
+
+// --- Hero Section ---
+.aboutHeroSection {
+  background-color: #000000;
+  color: $text-white;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pageHeaderContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.pageTitle {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: $text-white;
+}
+
+// --- Intro Section (Text + Image) ---
+.introSection {
+  padding: 80px 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.introContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 60px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+.introTitle {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: $text-dark;
+}
+
+.introText {
+  color: $text-muted;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.introImage {
+  width: 100%;
+  height: 500px;
+  background-color: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80') center/cover;
+  
+  @media (max-width: 768px) {
+    height: 300px;
+  }
+}
+
+// --- How It Works Section ---
+.howItWorksSection {
+  padding: 80px 50px;
+  background-color: $bg-light; // Hoặc màu trắng tuỳ thiết kế
+  width: 100%;
+  text-align: center;
+}
+
+.sectionCenteredHeader {
+  margin-bottom: 60px;
+
+  h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: $text-dark;
+  }
+
+  p {
+    color: $text-muted;
+    font-size: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  @media (max-width: 992px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stepCard {
+  background-color: white;
+  border-radius: 12px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.stepIcon {
+  margin-bottom: 25px;
+  color: $primary-color;
+  
+  // Vòng tròn bao quanh icon (nếu cần)
+  // width: 70px; height: 70px; background: #e0f2f1; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+}
+
+.stepTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: $text-dark;
+}
+
+.stepDesc {
+  font-size: 0.9rem;
+  color: $text-muted;
+  line-height: 1.6;
+}
+
+// --- Footer Styles (Tái sử dụng) ---
+.footer {
+  background-color: #000;
+  color: white;
+  padding: 80px 50px 20px 50px;
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto 60px auto;
+
+  @media (max-width: 992px) {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footerCol {
+  h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: white;
+  }
+}
+
+.footerLogo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.footerDesc {
+  color: #aaa;
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.footerLinks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.2s;
+
+    &:hover {
+      color: $primary-color;
+    }
+  }
+}
+
+.newsletterText {
+  color: #aaa;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.newsletterForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  input {
+    background-color: transparent;
+    border: 1px solid #333;
+    padding: 12px 15px;
+    border-radius: 6px;
+    color: white;
+    font-family: inherit;
+
+    &:focus {
+      outline: none;
+      border-color: $primary-color;
+    }
+  }
+}
+
+.btnSubscribe {
+  background-color: $primary-color;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover {
+    background-color: $primary-dark;
+  }
+}
+
+.footerBottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 30px;
+  border-top: 1px solid #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.footerBottomLinks {
+  display: flex;
+  gap: 20px;
+
+  a {
+    color: #aaa;
+    text-decoration: none;
+
+    &:hover {
+      color: white;
+      text-decoration: underline;
+    }
+  }
+}

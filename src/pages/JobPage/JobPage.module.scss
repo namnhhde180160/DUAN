@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+$primary-color: #2FA896;
+$primary-dark: #248c7d;
+$text-white: #ffffff;
+$text-grey: #cccccc;
+$text-dark: #333333;
+$text-muted: #666666;
+$bg-light: #f9f9f9;
+$border-color: #eeeeee;
+
+.wrapper { width: 100%; min-height: 100vh; display: flex; flex-direction: column; font-family: 'Poppins', sans-serif; background-color: $bg-light; }
+
+.jobHeroSection { background-color: #000000; color: $text-white; padding-bottom: 60px; display: flex; flex-direction: column; }
+.pageHeaderContainer { display: flex; justify-content: center; align-items: center; padding: 40px 20px; }
+.pageTitle { font-size: 3.5rem; font-weight: 700; color: $text-white; }
+
+.mainContainer { display: flex; max-width: 1300px; margin: 0 auto; padding: 50px 20px; gap: 40px; width: 100%; @media (max-width: 992px) { flex-direction: column; } }
+
+.sidebar { width: 300px; flex-shrink: 0; background-color: #e6f7f5; padding: 30px; border-radius: 12px; height: fit-content; @media (max-width: 992px) { width: 100%; } }
+.filterGroup { margin-bottom: 25px; h3 { font-size: 1rem; font-weight: 700; margin-bottom: 15px; color: $text-dark; } }
+.searchInput { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 0.9rem; outline: none; background: white; &:focus { border-color: $primary-color; } }
+.selectInput { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 0.9rem; outline: none; background: white; cursor: pointer; }
+.checkboxList { display: flex; flex-direction: column; gap: 10px; }
+.checkboxItem { display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; color: $text-muted; cursor: pointer; input { margin-right: 10px; accent-color: $primary-color; } span { flex: 1; } .count { background-color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; color: #999; } }
+.btnShowMore { background-color: $primary-color; color: white; border: none; width: 100%; padding: 10px; border-radius: 6px; font-weight: 600; cursor: pointer; margin-top: 10px; &:hover { background-color: $primary-dark; } }
+.salarySlider { width: 100%; accent-color: $primary-color; }
+.tagList { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { background-color: #d1fae5; color: $primary-dark; padding: 5px 10px; border-radius: 4px; font-size: 0.8rem; cursor: pointer; &:hover { background-color: $primary-color; color: white; } }
+
+.jobContent { flex: 1; }
+.contentHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; p { color: $text-muted; font-size: 0.95rem; } select { padding: 8px 12px; border: 1px solid #ddd; border-radius: 6px; outline: none; color: $text-muted; } }
+.jobList { display: flex; flex-direction: column; gap: 20px; }
+.jobCard { background-color: white; border: 1px solid $border-color; border-radius: 12px; padding: 30px; display: flex; justify-content: space-between; align-items: center; transition: box-shadow 0.3s, border-color 0.3s; position: relative; &:hover { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); border-color: $primary-color; } @media (max-width: 768px) { flex-direction: column; align-items: flex-start; gap: 20px; } }
+.timeBadge { position: absolute; top: 20px; left: 30px; background-color: #e0f2f1; color: $primary-dark; font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; font-weight: 500; }
+.jobContentWrapper { display: flex; gap: 20px; align-items: flex-start; flex: 1; margin-top: 20px; @media (max-width: 576px) { flex-direction: column; } }
+.companyLogoWrapper { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; color: white; flex-shrink: 0; }
+.jobInfo h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: 5px; color: $text-dark; }
+.companyName { color: $text-muted; font-size: 0.9rem; margin-bottom: 12px; display: block; }
+.jobTags { display: flex; flex-wrap: wrap; gap: 15px; }
+.jobTag { display: flex; align-items: center; gap: 6px; color: $text-muted; font-size: 0.85rem; svg { color: $primary-color; width: 16px; height: 16px; } }
+.jobActions { display: flex; align-items: center; gap: 15px; @media (max-width: 768px) { width: 100%; justify-content: space-between; } }
+.btnDetails { background-color: $primary-color; color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 500; cursor: pointer; transition: background 0.2s; &:hover { background-color: $primary-dark; } }
+.btnBookmark { background: none; border: none; cursor: pointer; color: #aaa; transition: color 0.2s; display: flex; align-items: center; &:hover { color: $primary-color; } }
+.pagination { display: flex; justify-content: flex-end; gap: 10px; margin-top: 40px; button { width: 40px; height: 40px; border: 1px solid #ddd; background: white; border-radius: 6px; cursor: pointer; font-weight: 500; color: $text-muted; &:hover { border-color: $primary-color; color: $primary-color; } &.active { background-color: $primary-color; color: white; border-color: $primary-color; } &.nextBtn { width: auto; padding: 0 15px; } } }
+
+.topCompanySection { padding: 80px 50px; background-color: $bg-light; text-align: center; width: 100%; }
+.sectionCenteredHeader { margin-bottom: 50px; h2 { font-size: 2.5rem; font-weight: 700; margin-bottom: 10px; color: $text-dark; } p { color: $text-muted; font-size: 1rem; } }
+.companyGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; max-width: 1200px; margin: 0 auto; @media (max-width: 992px) { grid-template-columns: repeat(2, 1fr); } @media (max-width: 576px) { grid-template-columns: 1fr; } }
+.companyCard { background-color: white; border-radius: 12px; padding: 40px 20px; display: flex; flex-direction: column; align-items: center; transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; &:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); } }
+.companyIcon { font-size: 3rem; margin-bottom: 20px; color: $text-dark; }
+.companyTitle { font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; color: $text-dark; }
+.companyDesc { font-size: 0.9rem; color: $text-muted; margin-bottom: 25px; line-height: 1.6; }
+.companyOpenJobs { background-color: #e0f2f1; color: $primary-dark; padding: 8px 15px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+
+.footer { background-color: #000; color: white; padding: 80px 50px 20px 50px; }
+.footerContent { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.5fr; gap: 40px; max-width: 1200px; margin: 0 auto 60px auto; @media (max-width: 992px) { grid-template-columns: 1fr 1fr; gap: 30px; } @media (max-width: 576px) { grid-template-columns: 1fr; } }
+.footerCol h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: 25px; color: white; }
+.footerLogo { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; font-weight: 600; margin-bottom: 20px; }
+.footerDesc { color: #aaa; line-height: 1.6; max-width: 300px; }
+.footerLinks { list-style: none; display: flex; flex-direction: column; gap: 15px; a { color: #aaa; text-decoration: none; transition: color 0.2s; &:hover { color: $primary-color; } } }
+.newsletterText { color: #aaa; margin-bottom: 20px; line-height: 1.6; }
+.newsletterForm { display: flex; flex-direction: column; gap: 15px; input { background-color: transparent; border: 1px solid #333; padding: 12px 15px; border-radius: 6px; color: white; font-family: inherit; &:focus { outline: none; border-color: $primary-color; } } }
+.btnSubscribe { background-color: $primary-color; color: white; border: none; padding: 12px; border-radius: 6px; font-weight: 600; cursor: pointer; transition: background 0.2s; &:hover { background-color: $primary-dark; } }
+.footerBottom { max-width: 1200px; margin: 0 auto; padding-top: 30px; border-top: 1px solid #222; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; color: #666; font-size: 0.9rem; }
+.footerBottomLinks { display: flex; gap: 20px; a { color: #aaa; text-decoration: none; &:hover { color: white; text-decoration: underline; } } }
